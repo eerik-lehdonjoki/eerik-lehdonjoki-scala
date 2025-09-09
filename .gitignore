@@ -1,0 +1,34 @@
+# sbt / Scala
+/target/
+/project/target/
+/project/project/
+/.bsp/
+.metals/
+.scala-build/
+
+# Coursier
+.coursier/
+Coursier/cache/
+.cache/coursier/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Metals / Bloop
+.bloop/
+.metals/
+
+# Worksheets
+*.worksheet.sc
+
+# Misc
+*.tmp
